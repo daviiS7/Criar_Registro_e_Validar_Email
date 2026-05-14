@@ -33,7 +33,10 @@ Este é um sistema simples de cadastro de usuários com validação de e-mail ut
 5. Instale e Execute a composer(caso necessário):
 6. Acesse no navegador: http://localhost/nome-do-projeto
 
-sql do projeto
+---
+
+#Sql do projeto
+```sql
 CREATE TABLE users (
  id INT AUTO_INCREMENT PRIMARY KEY,
  name VARCHAR(100),
@@ -43,6 +46,17 @@ CREATE TABLE users (
  is_verified TINYINT DEFAULT 0,
  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+```
+#IMAGEM 1:
+![Tela de cadastro](img_project/imagem1.png)
 
+#IMAGEM 2:
+![Tela de validção através de um código enviado para o email cadastrado](img_project/imagem2.png)
+
+#IMAGEM 3:
+![Tela do Código no Email](img_project/imagem3.png)
+
+#IMAGEM 4:
+![Tela de Email confirmado como válido](img_project/iamgem4.png)
 
 
