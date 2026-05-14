@@ -57,6 +57,6 @@ CREATE TABLE users (
 ![Tela do Código no Email](img_project/imagem3.png)
 
 #IMAGEM 4:
-![Tela de Email confirmado como válido](img_project/iamgem4.png)
+![Tela de Email confirmado como válido](img_project/imagem4.png)
 
 
